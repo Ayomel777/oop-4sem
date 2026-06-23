@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Library>
+  <Newspaper id="1">
+    <Title>New Newspaper</Title>
+    <Year>2026</Year>
+    <PublicationDate>12.05.2003</PublicationDate>
+    <Circulation>21356</Circulation>
+  </Newspaper>
+  <Encyclopedia id="3">
+    <Title>New Encyclopedia</Title>
+    <Year>2026</Year>
+    <Author>dfg</Author>
+    <Publisher>gdfg</Publisher>
+    <PageCount>44</PageCount>
+    <Volume>45</Volume>
+    <Edition>dfg</Edition>
+  </Encyclopedia>
+</Library>

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0/toFu93WQE=",
+  "success": true,
+  "projectFilePath": "D:\\BSUIR\\OOP_VS\\Lab1\\Lab1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Pavel\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.4\\microsoft.win32.systemevents.10.0.4.nupkg.sha512",
+    "C:\\Users\\Pavel\\.nuget\\packages\\system.drawing.common\\10.0.4\\system.drawing.common.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

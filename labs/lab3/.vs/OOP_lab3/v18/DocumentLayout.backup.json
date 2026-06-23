@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BSUIR\\OOP_VS\\lab3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\encyclopedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\encyclopedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\serialization\\xmlcatalogserializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\serialization\\xmlcatalogserializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3.csproj|D:\\BSUIR\\OOP_VS\\lab3\\oop_lab3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3.csproj|solutionrelative:oop_lab3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\libraryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\libraryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\textbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\textbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\serialization\\itemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\serialization\\itemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\scientificjournal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\scientificjournal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\newspaper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\newspaper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|d:\\bsuir\\oop_vs\\lab3\\oop_lab3\\models\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA41347-5312-1990-4D90-B2A36BF62AB6}|OOP_lab3\\OOP_lab3.csproj|solutionrelative:oop_lab3\\models\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\MainForm.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\MainForm.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP_lab3\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T06:26:09.143Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XmlCatalogSerializer.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Serialization\\XmlCatalogSerializer.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Serialization\\XmlCatalogSerializer.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Serialization\\XmlCatalogSerializer.cs",
+              "RelativeToolTip": "OOP_lab3\\Serialization\\XmlCatalogSerializer.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwD0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:39:20.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Textbook.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Textbook.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\Textbook.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Textbook.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\Textbook.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:37:20.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScientificJournal.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\ScientificJournal.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\ScientificJournal.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\ScientificJournal.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\ScientificJournal.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:37:04.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Newspaper.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Newspaper.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\Newspaper.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Newspaper.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\Newspaper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA8wAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:36:51.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibraryItem.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\LibraryItem.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\LibraryItem.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\LibraryItem.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\LibraryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:31:37.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\Book.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Book.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\Book.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:30:24.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\MainForm.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\MainForm.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP_lab3\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:42:19.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Encyclopedia.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Encyclopedia.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\Encyclopedia.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Encyclopedia.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\Encyclopedia.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:36:08.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ItemFactory.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Serialization\\ItemFactory.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Serialization\\ItemFactory.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Serialization\\ItemFactory.cs",
+              "RelativeToolTip": "OOP_lab3\\Serialization\\ItemFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:37:47.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\MainForm.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\MainForm.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\MainForm.cs",
+              "RelativeToolTip": "OOP_lab3\\MainForm.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAIwDwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:42:24.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Magazine.cs",
+              "RelativeDocumentMoniker": "OOP_lab3\\Models\\Magazine.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab3\\OOP_lab3\\Models\\Magazine.cs",
+              "RelativeToolTip": "OOP_lab3\\Models\\Magazine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:36:26.465Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

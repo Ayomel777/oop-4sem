@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BSUIR\\OOP_VS\\lab456\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\patterns\\observer\\plugineventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\patterns\\observer\\plugineventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\patterns\\observer\\ipluginobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\patterns\\observer\\ipluginobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\patterns\\decorator\\loggingprocessingplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\patterns\\decorator\\loggingprocessingplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\patterns\\adapter\\encryptionpluginadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\patterns\\adapter\\encryptionpluginadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31614A22-8D38-48AB-7039-DA4FF007113B}|FriendEncryptionPlugin\\FriendEncryptionPlugin.csproj|d:\\bsuir\\oop_vs\\lab456\\friendencryptionplugin\\ifriendencryptionplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31614A22-8D38-48AB-7039-DA4FF007113B}|FriendEncryptionPlugin\\FriendEncryptionPlugin.csproj|solutionrelative:friendencryptionplugin\\ifriendencryptionplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31614A22-8D38-48AB-7039-DA4FF007113B}|FriendEncryptionPlugin\\FriendEncryptionPlugin.csproj|d:\\bsuir\\oop_vs\\lab456\\friendencryptionplugin\\friendencryptionplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31614A22-8D38-48AB-7039-DA4FF007113B}|FriendEncryptionPlugin\\FriendEncryptionPlugin.csproj|solutionrelative:friendencryptionplugin\\friendencryptionplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\processingregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\processingregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93785BA-A30C-A655-066B-94CE6B24B0E8}|ExternalProcessing_XmlToJson\\ExternalProcessing_XmlToJson.csproj|d:\\bsuir\\oop_vs\\lab456\\externalprocessing_xmltojson\\xmltojsonplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93785BA-A30C-A655-066B-94CE6B24B0E8}|ExternalProcessing_XmlToJson\\ExternalProcessing_XmlToJson.csproj|solutionrelative:externalprocessing_xmltojson\\xmltojsonplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3062020-A927-8298-FE8C-D58812B2A0BC}|PluginSigner\\PluginSigner.csproj|d:\\bsuir\\oop_vs\\lab456\\pluginsigner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3062020-A927-8298-FE8C-D58812B2A0BC}|PluginSigner\\PluginSigner.csproj|solutionrelative:pluginsigner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\pluginsigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\pluginsigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\pluginregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\pluginregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86095D0-897D-45A7-57DF-C83D8D07A856}|ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj|d:\\bsuir\\oop_vs\\lab456\\externalplugin_triangle\\externalplugin_triangle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E86095D0-897D-45A7-57DF-C83D8D07A856}|ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj|solutionrelative:externalplugin_triangle\\externalplugin_triangle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86095D0-897D-45A7-57DF-C83D8D07A856}|ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj|d:\\bsuir\\oop_vs\\lab456\\externalplugin_triangle\\triangleplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E86095D0-897D-45A7-57DF-C83D8D07A856}|ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj|solutionrelative:externalplugin_triangle\\triangleplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86095D0-897D-45A7-57DF-C83D8D07A856}|ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj|d:\\bsuir\\oop_vs\\lab456\\externalplugin_triangle\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E86095D0-897D-45A7-57DF-C83D8D07A856}|ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj|solutionrelative:externalplugin_triangle\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\plugins\\circleplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\plugins\\circleplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\plugins\\iplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\plugins\\iplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|d:\\bsuir\\oop_vs\\lab456\\oop_lab2\\oop_lab2\\plugins\\iprocessingplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\plugins\\iprocessingplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|D:\\BSUIR\\OOP_VS\\lab456\\oop_lab2\\oop_lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F0CD155-94D6-93EE-D89D-186094A85F71}|OOP_lab2\\OOP_lab2.csproj|solutionrelative:oop_lab2\\oop_lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFriendEncryptionPlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\FriendEncryptionPlugin\\IFriendEncryptionPlugin.cs",
+              "RelativeDocumentMoniker": "FriendEncryptionPlugin\\IFriendEncryptionPlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\FriendEncryptionPlugin\\IFriendEncryptionPlugin.cs",
+              "RelativeToolTip": "FriendEncryptionPlugin\\IFriendEncryptionPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:02:07.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EncryptionPluginAdapter.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Adapter\\EncryptionPluginAdapter.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Patterns\\Adapter\\EncryptionPluginAdapter.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Adapter\\EncryptionPluginAdapter.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Patterns\\Adapter\\EncryptionPluginAdapter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:51:10.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoggingProcessingPlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Decorator\\LoggingProcessingPlugin.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Patterns\\Decorator\\LoggingProcessingPlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Decorator\\LoggingProcessingPlugin.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Patterns\\Decorator\\LoggingProcessingPlugin.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T19:50:04.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPluginObserver.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Observer\\IPluginObserver.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Patterns\\Observer\\IPluginObserver.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Observer\\IPluginObserver.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Patterns\\Observer\\IPluginObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T19:50:18.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PluginEventManager.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Observer\\PluginEventManager.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Patterns\\Observer\\PluginEventManager.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Patterns\\Observer\\PluginEventManager.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Patterns\\Observer\\PluginEventManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T19:50:25.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FriendEncryptionPlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\FriendEncryptionPlugin\\FriendEncryptionPlugin.cs",
+              "RelativeDocumentMoniker": "FriendEncryptionPlugin\\FriendEncryptionPlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\FriendEncryptionPlugin\\FriendEncryptionPlugin.cs",
+              "RelativeToolTip": "FriendEncryptionPlugin\\FriendEncryptionPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T07:13:05.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProcessingRegistry.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\ProcessingRegistry.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\ProcessingRegistry.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\ProcessingRegistry.cs",
+              "RelativeToolTip": "OOP_lab2\\ProcessingRegistry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:56:41.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PluginSigner.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\PluginSigner.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\PluginSigner.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\PluginSigner.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\PluginSigner.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:19:02.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExternalPlugin_Triangle.csproj",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj",
+              "RelativeDocumentMoniker": "ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj",
+              "RelativeToolTip": "ExternalPlugin_Triangle\\ExternalPlugin_Triangle.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T17:22:33.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\PluginSigner\\Program.cs",
+              "RelativeDocumentMoniker": "PluginSigner\\Program.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\PluginSigner\\Program.cs",
+              "RelativeToolTip": "PluginSigner\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T19:49:28.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "XmlToJsonPlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalProcessing_XmlToJson\\XmlToJsonPlugin.cs",
+              "RelativeDocumentMoniker": "ExternalProcessing_XmlToJson\\XmlToJsonPlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalProcessing_XmlToJson\\XmlToJsonPlugin.cs",
+              "RelativeToolTip": "ExternalProcessing_XmlToJson\\XmlToJsonPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:59:52.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Plugins\\IPlugin.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Plugins\\IPlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Plugins\\IPlugin.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Plugins\\IPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:48:39.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalPlugin_Triangle\\Triangle.cs",
+              "RelativeDocumentMoniker": "ExternalPlugin_Triangle\\Triangle.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalPlugin_Triangle\\Triangle.cs",
+              "RelativeToolTip": "ExternalPlugin_Triangle\\Triangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:29:20.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PluginRegistry.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\PluginRegistry.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\PluginRegistry.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\PluginRegistry.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\PluginRegistry.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAgwJoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:56:10.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProcessingPlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Plugins\\IProcessingPlugin.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Plugins\\IProcessingPlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Plugins\\IProcessingPlugin.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Plugins\\IProcessingPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:02:20.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TrianglePlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalPlugin_Triangle\\TrianglePlugin.cs",
+              "RelativeDocumentMoniker": "ExternalPlugin_Triangle\\TrianglePlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\ExternalPlugin_Triangle\\TrianglePlugin.cs",
+              "RelativeToolTip": "ExternalPlugin_Triangle\\TrianglePlugin.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwDYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:10:08.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CirclePlugin.cs",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Plugins\\CirclePlugin.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Plugins\\CirclePlugin.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Plugins\\CirclePlugin.cs",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Plugins\\CirclePlugin.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:10:00.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Form1.cs",
+              "RelativeDocumentMoniker": "OOP_lab2\\OOP_lab2\\Form1.cs",
+              "ToolTip": "D:\\BSUIR\\OOP_VS\\lab456\\OOP_lab2\\OOP_lab2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP_lab2\\OOP_lab2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:46:21.508Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

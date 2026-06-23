@@ -1,0 +1,16 @@
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\bin\Debug\net10.0-windows\OOP_lab3.exe
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\bin\Debug\net10.0-windows\OOP_lab3.deps.json
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\bin\Debug\net10.0-windows\OOP_lab3.runtimeconfig.json
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\bin\Debug\net10.0-windows\OOP_lab3.dll
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\bin\Debug\net10.0-windows\OOP_lab3.pdb
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.GeneratedMSBuildEditorConfig.editorconfig
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.AssemblyInfoInputs.cache
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.AssemblyInfo.cs
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.csproj.CoreCompileInputs.cache
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.dll
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\refint\OOP_lab3.dll
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.pdb
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.genruntimeconfig.cache
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\ref\OOP_lab3.dll
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.MainForm.resources
+D:\BSUIR\OOP_VS\lab3\OOP_lab3\obj\Debug\net10.0-windows\OOP_lab3.csproj.GenerateResource.cache
